@@ -1,0 +1,1 @@
+This project includes original open-source components. Enhancements and customization added by Harshal Nagpure.
